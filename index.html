@@ -1,0 +1,672 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KueKu</title>
+  <link rel="stylesheet" href="index.css"/>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg custom-nav fixed-top">
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center gap-2 logo" href="#">
+      <img src="lgo.png" class="logo-img" alt="logo">
+      🍰 SweetThooth 🍰
+    </a>
+    <button class="navbar-toggler bg-light" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto align-items-center gap-3">
+        <li class="nav-item"><a class="nav-link text-white" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link text-white" href="#about">Tentang</a></li>
+        <li class="nav-item"><a class="nav-link text-white" href="#menu">Menu</a></li>
+        <li class="nav-item"><a class="nav-link text-white" href="#produk">Produk</a></li>
+        <li class="nav-item"><a class="nav-link text-white" href="#best-seller">Best seller</a></li>
+        <li class="nav-item"><a class="nav-link text-white" href="#promo-offline">Promo</a></li>
+        <li class="nav-item"><a class="nav-link text-white" href="#testimoni">Testimoni</a></li>
+        <li class="nav-item"><a class="nav-link text-white" href="#tips">Tips</a></li>
+        <li class="nav-item"><a class="nav-link text-white" href="#contact">Kontak</a></li>
+        <li class="nav-item">
+          <a class="btn order-btn" href="form.html">Order</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+    <div class="sparkle"></div>
+    <div class="sparkle"></div>
+    <div class="sparkle"></div>
+    <div class="sparkle"></div>
+    <div class="sparkle"></div>
+</nav>
+
+<section class="home" id="home">
+  <div class="home-content">
+    <h1>Rasakan Manisnya Kebahagiaan di SweetThooth</h1>
+    <p>Setiap potongan kue dibuat dengan cinta, rasa hangat,<br>dan bahan terbaik — khusus untukmu. ✨🍰</p>
+    <div class="btn-group">
+      <a href="#menu" class="btn-home">Jelajahi Menu</a>
+      <a href="form.html" class="btn-home btn-second">Pesan Sekarang</a>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="py-5">
+  <div class="container">
+    <div class="row align-items-center about-wrapper">
+      <div class="col-lg-5 text-center mb-4 mb-lg-0">
+        <img src="tokoform.jpg" class="about-img img-fluid" alt="Toko Kue">
+      </div>
+      <div class="col-lg-7">
+        <h2 class="about-title mb-3">Tentang SweetThooth 🍰</h2>
+        <p>SweetThooth adalah usaha rumahan yang menghadirkan berbagai kue dan snack buatan tangan dengan bahan pilihan. Kami percaya bahwa setiap gigitan harus membawa kebahagiaan — dibuat fresh setiap hari tanpa bahan pengawet.</p>
+        <p>Kami melayani pesanan harian, catering kecil, hampers, hingga kue ulang tahun. Dengan harga ramah dan kualitas premium, SweetThooth menjadi pilihan favorit untuk keluarga, sekolah, dan acara spesial.</p>
+        <a href="form.html" class="about-btn mt-3">Pesan Sekarang</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="our-story-section py-5">
+  <div class="container">
+    <div class="text-center mb-5">
+      <h2 class="story-title">Our Story</h2>
+      <p class="story-subtitle">Perjalanan kami menghadirkan manisnya kebahagiaan untuk setiap gigitan.</p>
+    </div>
+
+    <div class="row align-items-center g-5">
+      <div class="col-md-6 order-md-1">
+        <div class="story-content p-4 rounded shadow animate-left">
+          <h3>Sejak Awal</h3>
+          <p>Kami memulai perjalanan ini dengan satu impian sederhana: menghadirkan makanan manis yang tak hanya lezat tapi juga membuat setiap momen lebih berkesan.</p>
+          
+          <h3>Visi Kami</h3>
+          <p>Menjadi toko kue yang membawa kebahagiaan dalam setiap gigitan, menghadirkan rasa yang unik, dan menciptakan pengalaman manis yang tak terlupakan.</p>
+
+          <h3>Misi Kami</h3>
+          <ul class="story-list">
+            <li>Menggunakan bahan berkualitas tinggi dan segar.</li>
+            <li>Menciptakan kue yang estetik dan lezat.</li>
+            <li>Membawa pengalaman manis ke setiap rumah.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="col-md-6 order-md-2 text-center animate-right">
+        <div class="story-img-wrapper">
+          <img src="tk3.jpg" alt="Toko kami" class="img-fluid rounded story-img shadow">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="menu" class="produk py-5">
+  <div class="container">
+    <h2 class="produk-title text-center mb-5">Menu Kami</h2>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="produk-card">
+          <img src="cklt (1).jpg" class="produk-img" alt="Cake Premium">
+          <h3 class="produk-name">Chocolate Soft Cake</h3>
+          <p class="produk-desc">Cake coklat lembut dengan aroma kakao premium.</p>
+          <a href="#cake" class="btn-produk">Lihat Detail</a>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="produk-card">
+          <img src="cupcake.jpg" class="produk-img" alt="Cupcake">
+          <h3 class="produk-name">Vanilla Cream Cupcake</h3>
+          <p class="produk-desc">Cupcake vanilla ringan dengan topping cream lembut.</p>
+          <a href="#cupcake" class="btn-produk">Lihat Detail</a>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="produk-card">
+          <img src="brow.jpg" class="produk-img" alt="Brownies">
+          <h3 class="produk-name">Soft Fudge Brownies</h3>
+          <p class="produk-desc">Brownies fudgy dengan rasa coklat yang kaya.</p>
+          <a href="#brownies" class="btn-produk">Lihat Detail</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="produk" class="py-5">
+  <div class="container">
+    <h2 class="text-center title-produk mb-4">Our Products</h2>
+    <p class="text-center subtitle mb-5">Choose your favorite sweets from our premium selections</p>
+    <ul class="nav nav-pills justify-content-center mb-4 gap-2" id="pills-tab" role="tablist">
+      <li class="nav-item"><button class="nav-link active" data-bs-toggle="pill" data-bs-target="#cake">Cake</button></li>
+      <li class="nav-item"><button class="nav-link" data-bs-toggle="pill" data-bs-target="#cupcake">Cupcake</button></li>
+      <li class="nav-item"><button class="nav-link" data-bs-toggle="pill" data-bs-target="#brownies">Brownies</button></li>
+    </ul>
+
+    <div class="tab-content">
+      <div class="tab-pane fade show active" id="cake">
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="product-card">
+              <img src="red (3).jpg" alt="">
+              <h5>Chocolate Cake</h5>
+              <p class="desc">Moist chocolate cake dengan premium cocoa.</p>
+              <p class="harga">Rp 120.000</p>
+              <a href="form.html" class="btn-order">Order Now</a>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="product-card">
+              <img src="red (6).jpg" alt="">
+              <h5>Vanilla Dream</h5>
+              <p class="desc">Soft vanilla cake dengan cream lembut.</p>
+              <p class="harga">Rp 110.000</p>
+              <a href="form.html" class="btn-order">Order Now</a>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="product-card">
+              <img src="red (1).jpg" alt="">
+              <h5>Red Velvet</h5>
+              <p class="desc">Red velvet klasik dengan cheese premium.</p>
+              <p class="harga">Rp 130.000</p>
+              <a href="form.html" class="btn-order">Order Now</a>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="product-card">
+              <img src="red (4).jpg" alt="">
+              <h5>Matcha Cake</h5>
+              <p class="desc">Cake lembut dengan matcha Jepang.</p>
+              <p class="harga">Rp 135.000</p>
+              <a href="form.html" class="btn-order">Order Now</a>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="product-card">
+              <img src="red (5).jpg" alt="">
+              <h5>Strawberry Cake</h5>
+              <p class="desc">Isi strawberry segar, manis dan fresh.</p>
+              <p class="harga">Rp 125.000</p>
+              <a href="form.html" class="btn-order">Order Now</a>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="product-card">
+              <img src="red (2).jpg" alt="">
+              <h5>Caramel Cake</h5>
+              <p class="desc">Cake lembut dengan caramel silky.</p>
+              <p class="harga">Rp 120.000</p>
+              <a href="form.html" class="btn-order">Order Now</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tab-pane fade" id="cupcake">
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="product-card">
+              <img src="c (6).jpg" alt="">
+              <h5>Chocolate Cupcake</h5>
+              <p class="desc">Cupcake coklat lembut dengan creamy.</p>
+              <p class="harga">Rp 60.000</p>
+              <a class="btn-order" href="form.html">Order Now</a>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="product-card">
+              <img src="c (5).jpg" alt="">
+              <h5>Strawberry Swirl Cupcake</h5>
+              <p class="desc">Buttercream strawberry cake vanilla.</p>
+              <p class="harga">Rp 55.000</p>
+              <a class="btn-order" href="form.html">Order Now</a>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="product-card">
+              <img src="c (4).jpg" alt="">
+              <h5>Blueberry Frost Cupcake</h5>
+              <p class="desc">Topping blueberry fresh dan cream lembut.</p>
+              <p class="harga">Rp 56.000</p>
+              <a class="btn-order" href="form.html">Order Now</a>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="product-card">
+              <img src="c (3).jpg" alt="">
+              <h5>Oreo Crunch Cupcake</h5>
+              <p class="desc">Cupcake vanilla dengan taburan Oreo.</p>
+              <p class="harga">Rp 58.000</p>
+              <a class="btn-order" href="form.html">Order Now</a>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="product-card">
+              <img src="c (2).jpg" alt="">
+              <h5>Lemon Butter Cupcake</h5>
+              <p class="desc">Rasa segar lemon dan buttercream lembut.</p>
+              <p class="harga">Rp 52.500</p>
+              <a class="btn-order" href="form.html">Order Now</a>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="product-card">
+              <img src="c (1).jpg" alt="">
+              <h5>Red Velvet Mini Cupcake</h5>
+              <p class="desc">Red velvet mini dengan cream cheese khas.</p>
+              <p class="harga">Rp 58.500</p>
+              <a class="btn-order" href="form.html">Order Now</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tab-pane fade" id="brownies">
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="product-card">
+              <img src="b (6).jpg" alt="">
+              <h5>Fudgy Brownies</h5>
+              <p class="desc">Brownies fudgy coklat pekat, manis dan lumer di mulut.</p>
+              <p class="harga">Rp 250.000</p>
+              <a class="btn-order" href="form.html">Order Now</a>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="product-card">
+              <img src="b (5).jpg" alt="">
+              <h5>Almond Crunch Brownies</h5>
+              <p class="desc">Fudgy brownies dengan taburan almond panggang.</p>
+              <p class="harga">Rp 270.000</p>
+              <a class="btn-order" href="form.html">Order Now</a>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="product-card">
+              <img src="b (4).jpg" alt="">
+              <h5>Cheese Lava Brownies</h5>
+              <p class="desc">Brownies dengan filling keju meleleh di tengah.</p>
+              <p class="harga">Rp 260.000</p>
+              <a class="btn-order" href="form.html">Order Now</a>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="product-card">
+              <img src="b (3).jpg" alt="">
+              <h5>Dark Choco Bites</h5>
+              <p class="desc">Brownies coklat hitam dengan rasa strong dan legit.</p>
+              <p class="harga">Rp 250.000</p>
+              <a class="btn-order" href="form.html">Order Now</a>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="product-card">
+              <img src="b (2).jpg" alt="">
+              <h5>Matcha Brownies</h5>
+              <p class="desc">Brownies hijau lembut dengan matcha Jepang.</p>
+              <p class="harga">Rp 270.000</p>
+              <a class="btn-order" href="form.html">Order Now</a>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="product-card">
+              <img src="b (1).jpg" alt="">
+              <h5>Nutella Swirl Brownies</h5>
+              <p class="desc">Brownies dengan swirl Nutella yang kaya rasa.</p>
+              <p class="harga">Rp 280.000</p>
+              <a class="btn-order" href="form.html">Order Now</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section id="best-seller" class="best-seller-section">
+  <div class="container">
+    <h2 class="section-title text-center mb-5">✨ Best Seller SweetThooth ✨</h2>
+    <div class="row justify-content-center g-4">
+      <div class="col-md-4">
+        <div class="best-card">
+          <div class="badge-best">Best Seller</div>
+          <img src="rtlj (2).jpg" class="best-img" alt="Cake Premium">
+          <div class="best-content">
+            <h3 class="best-name">Matcha Cream Cake</h3>
+            <p class="best-desc">Lembut, wangi matcha premium, topping krim fresh.</p>
+            <button class="best-btn">Pesan Sekarang</button>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="best-card">
+          <div class="badge-best">Top Rating</div>
+          <img src="rtlj (1).jpg" class="best-img" alt="Cupcake">
+          <div class="best-content">
+            <h3 class="best-name">Lemon Cupcake</h3>
+            <p class="best-desc">Warna kuning dengan buttercream lembut & manis seimbang.</p>
+            <button class="best-btn">Pesan Sekarang</button>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="best-card">
+          <div class="badge-best">Favorit</div>
+          <img src="rtlj (3).jpg" class="best-img" alt="Brownies">
+          <div class="best-content">
+            <h3 class="best-name">Dark Fudge Brownies</h3>
+            <p class="best-desc">Brownies pekat dengan tekstur fudgy mewah dan lumer di mulut.</p>
+            <button class="best-btn">Pesan Sekarang</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="promo-offline" class="py-5">
+  <div class="container">
+    <div class="text-center mb-5">
+      <h2 class="promo-title">Promo Spesial Langsung di Toko!</h2>
+      <p class="promo-subtitle">Datang ke toko kami dan nikmati diskon serta penawaran khusus.</p>
+    </div>
+    <div class="row justify-content-center g-4">
+      <div class="col-md-6 col-lg-4">
+        <div class="promo-card text-center position-relative">
+          <span class="badge-offline">Promo Offline</span>
+          <img src="po (1).jpg" class="img-fluid mb-3 rounded" alt="Promo Produk">
+          <h5 class="promo-name">Diskon 10% Semua Produk</h5>
+          <p class="promo-desc">Hanya berlaku jika membeli langsung di toko hari ini.</p>
+          <a href="#" class="btn btn-promo">Kunjungi Toko</a>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="promo-card text-center position-relative">
+          <span class="badge-offline">Promo Offline</span>
+          <img src="po (2).jpg" class="img-fluid mb-3 rounded" alt="Promo Produk">
+          <h5 class="promo-name">Buy 2 Get 1 Free</h5>
+          <p class="promo-desc">Penawaran khusus hanya untuk pembelian langsung di toko.</p>
+          <a href="#" class="btn btn-promo">Kunjungi Toko</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="testimoni" class="testimonial-section py-5">
+  <div class="container">
+    <h2 class="text-center mb-5 title-testi">Apa Kata Mereka?</h2>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="testi-card p-4">
+          <img src="o1.jpg" class="testi-img" alt="user">
+          <h5 class="mt-3">Aulia Rahman</h5>
+          <p class="role">Mahasiswa</p>
+          <p class="testi-text">“Kuenya lembut banget, enak parah! Pelayanan juga cepat. Pasti beli lagi!”</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="testi-card p-4">
+          <img src="02.jpg" class="testi-img" alt="user">
+          <h5 class="mt-3">Sinta Meilani</h5>
+          <p class="role">Karyawan Kantor</p>
+          <p class="testi-text">“Packaging rapi dan rasa kuenya itu lumer banget di mulut. Aesthetic juga!”</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="testi-card p-4">
+          <img src="o3.jpg" class="testi-img" alt="user">
+          <h5 class="mt-3">Fadli Pratama</h5>
+          <p class="role">Content Creator</p>
+          <p class="testi-text">“Pas banget buat konten! Visual cake-nya cantik, rasanya juga juara.”</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="tips" class="blog-section py-5">
+  <div class="container">
+    <div class="text-center mb-5">
+      <h2 class="blog-title">Our Sweet Blog</h2>
+      <p class="blog-subtitle">Tips, cerita, dan resep manis dari toko kami</p>
+    </div>
+
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="blog-card">
+          <img src="bg (3).jpg" alt="Blog 1">
+          <div class="blog-content">
+            <h5>Rahasia Cupcake Lembut</h5>
+            <p>Temukan tips membuat cupcake yang selalu lembut dan manis di setiap gigitan.</p>
+            <a href="https://share.google/g1gTAVOsBCvVfRTek" class="blog-btn">Read More</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="blog-card">
+          <img src="bg (2).jpg" alt="Blog 2">
+          <div class="blog-content">
+            <h5>Cerita di Balik Brownies</h5>
+            <p>Kami membagikan cerita bagaimana brownies klasik kami menjadi favorit pelanggan.</p>
+            <a href="https://share.google/BE3yOhjyglQbgbC0p" class="blog-btn">Read More</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="blog-card">
+          <img src="bg (1).jpg" alt="Blog 3">
+          <div class="blog-content">
+            <h5>Resep Kue Ultah Spesial</h5>
+            <p>Inspirasi kue ulang tahun cantik dan lezat yang bisa kamu coba di rumah.</p>
+            <a href="https://share.google/0kNWRCxv3ZZt8M1uQ" class="blog-btn">Read More</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="tips" class="py-5 tips-section">
+  <div class="container">
+
+    <!-- JUDUL SECTION -->
+    <div class="text-center mb-5">
+      <h2 class="section-title">Tips Menikmati Kue</h2>
+      <p class="section-subtitle">Biar setiap gigitan makin sempurna 🍰✨</p>
+    </div>
+
+    <div class="row align-items-center g-4 justify-content-center">
+
+      <!-- LEFT CARD -->
+      <div class="col-md-4">
+        <div class="tip-card text-center p-4">
+          <h4 class="title mb-3">Rahasia Nikmat</h4>
+          <p>Hangatkan sedikit untuk aroma butter yang lebih harum!</p>
+          <button class="btn tip-btn mt-3">Baca Tips Lain</button>
+        </div>
+      </div>
+
+      <!-- CENTER IMAGE -->
+      <div class="col-md-4 text-center">
+        <img src="tk76.jpg"
+          class="img-fluid rounded-4 tip-img" alt="cake">
+      </div>
+
+      <!-- RIGHT CARD -->
+      <div class="col-md-4">
+        <div class="tip-card text-center p-4">
+          <h4 class="title mb-3">Moment Manis</h4>
+          <p>Foto dulu sebelum makan, biar estetik dan tidak lupa dengan rasanya!</p>
+          <button class="btn tip-btn mt-3">Share Sekarang 📸</button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="contact-section" id="contact">
+  <div class="contact-container">
+
+    <div class="contact-info">
+      <h2>Hubungi Kami</h2>
+      <p>Kami siap membantu pemesanan kue, konsultasi desain, atau pertanyaan lainnya.</p>
+
+      <div class="info-card">
+        <i>📍</i>
+        <span>Jl. Manis Lembut No. 27, Sweet Town</span>
+      </div>
+      <div class="info-card">
+        <i>📞</i>
+        <span>+62 812-3456-7890</span>
+      </div>
+      <div class="info-card">
+        <i>✉️</i>
+        <span>SweetThooth@gmail.com</span>
+      </div>
+      <div class="info-card">
+        <i>🎵</i>
+        <span>@SweetThooth_official</span>
+      </div>
+
+    </div>
+
+    <form class="contact-form">
+      <h3>Kirim Pesan</h3>
+      <input type="text" placeholder="Nama Lengkap" required />
+      <input type="email" placeholder="Email" required />
+      <textarea placeholder="Pesan Anda..." required></textarea>
+      <button type="submit">Kirim</button>
+    </form>
+
+  </div>
+</section>
+
+<section class="delivery-info">
+  <h2>Delivery Info</h2>
+  <div class="delivery-container">
+    <div class="delivery-item">
+      <div class="icon">📍</div>
+      <div class="info">
+        <h3>Area Pengiriman</h3>
+        <p>Jember, Banyuwangi, Lumajang, dan sekitarnya</p>
+      </div>
+    </div>
+    <div class="delivery-item">
+      <div class="icon">💰</div>
+      <div class="info">
+        <h3>Ongkir</h3>
+        <p>Mulai dari Rp10.000,- (tergantung jarak)</p>
+      </div>
+    </div>
+    <div class="delivery-item">
+      <div class="icon">⏰</div>
+      <div class="info">
+        <h3>Jam Operasional</h3>
+        <p>Senin - Minggu: 08.00 - 20.00 WIB</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="newsletter">
+  <div class="newsletter-overlay"></div>
+
+  <div class="newsletter-content text-center">
+    <h2>Dapatkan Update Terbaru</h2>
+    <p>Berlangganan newsletter kami untuk mendapatkan informasi tentang produk terbaru dan penawaran spesial.</p>
+
+    <form class="newsletter-form d-flex justify-content-center gap-3 flex-wrap">
+      <input type="email" placeholder="Alamat email kamu" required>
+      <button type="submit">Berlangganan</button>
+    </form>
+  </div>
+</section>
+
+<footer class="super-footer">
+  <div class="container">
+
+    <div class="row footer-main">
+
+      <div class="col-lg-3 col-md-6 mb-4">
+        <h2 class="footer-logo">🍰 SweetThooth</h2>
+        <p class="footer-desc">
+          Menyajikan kue lembut, aroma butter fresh, dan manis yang pas. Setiap gigitan itu bahagia ✨
+        </p>
+        <div class="mini-banner">
+          <p>Diskon 20% setiap hari Minggu!</p>
+        </div>
+      </div>
+
+      <div class="col-lg-3 col-md-6 mb-4">
+        <h5 class="footer-title">Navigasi</h5>
+        <ul class="footer-list">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#produk">Produk</a></li>
+          <li><a href="#about">Tentang</a></li>
+          <li><a href="#testimoni">Testimoni</a></li>
+          <li><a href="#contact">Kontak</a></li>
+        </ul>
+      </div>
+
+      <div class="col-lg-3 col-md-6 mb-4">
+        <h5 class="footer-title">Varian Produk</h5>
+        <ul class="footer-list">
+          <li><a href="#">Cake Premium</a></li>
+          <li><a href="#">Cupcake Manis</a></li>
+          <li><a href="#">Brownies Lumer</a></li>
+          <li><a href="#">Kue Ulang Tahun</a></li>
+          <li><a href="#">Snack Box</a></li>
+        </ul>
+      </div>
+
+      <div class="col-lg-3 col-md-6 mb-4">
+        <h5 class="footer-title">Hubungi Kami</h5>
+        <div class="info-item"><i class="bi bi-geo-alt"></i> Jl. Manis No. 27</div>
+        <div class="info-item"><i class="bi bi-whatsapp"></i> 0812-3456-7890</div>
+        <div class="info-item"><i class="bi bi-envelope"></i> sweet@thooth.com</div>
+
+        <h5 class="footer-title mt-3">Sosial Media</h5>
+        <div class="social-row">
+          <a href="#" class="soc big"><i class="bi bi-instagram"></i></a>
+          <a href="#" class="soc big"><i class="bi bi-tiktok"></i></a>
+          <a href="#" class="soc big"><i class="bi bi-facebook"></i></a>
+          <a href="#" class="soc big"><i class="bi bi-whatsapp"></i></a>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="footer-line"></div>
+
+    <p class="footer-copy text-center">
+      © 2025 SweetThooth Bakery. Crafted with love & sugar 🍬
+    </p>
+
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<div class="music-player">
+  <div class="disk"></div>
+  <div class="notes">
+    <span>&#9835;</span>
+    <span>&#9833;</span>
+    <span>&#127926;</span>
+  </div>
+</div>
+
+<audio src="labaudio.mp3" autoplay loop></audio>
+
+</head>
+</body>

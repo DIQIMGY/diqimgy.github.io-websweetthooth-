@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Food Order Form</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+  <section id="halo">
+    <div class="container d-flex justify-content-center align-items-center min-vh-100">
+      <div class="row form-card shadow-lg rounded-4 overflow-hidden">
+
+        <div class="col-md-6 left-side text-white d-flex flex-column justify-content-center p-5">
+          <h1 class="fw-bold">Order Your Cake</h1>
+          <p class="mt-2">Delicious cake ready to be delivered to you!</p>
+        </div>
+
+        <div class="col-md-6 bg-white p-5">
+          <h3 class="fw-bold mb-4 text-center">Food Order</h3>
+
+          <form>
+            <div class="mb-3">
+              <label class="form-label">Nama Lengkap</label>
+              <input type="text" class="form-control" required>
+            </div>
+
+            <div class="mb-3">
+              <label class="form-label">Nomor WhatsApp</label>
+              <input type="text" class="form-control" required>
+            </div>
+
+            <div class="mb-3">
+              <label class="form-label">Pilih Makanan</label>
+              <select class="form-select" required>
+                <option selected disabled>Pilih menu...</option>
+                <option>cupcake</option>
+                <option>cake</option>
+                <option>brownies</option>
+              </select>
+            </div>
+
+            <div class="mb-3">
+              <label class="form-label">Catatan</label>
+              <textarea class="form-control" rows="3"></textarea>
+            </div>
+
+            <a href="thanks.html" class="btn btn-pink w-100 mt-2">Pesan Sekarang</a>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <div class="music-player">
+    <div class="disk"></div>
+    <div class="notes">
+      <span>&#9835;</span>
+      <span>&#9833;</span>
+      <span>&#127926;</span>
+    </div>
+  </div>
+
+  <audio src="lagu1.mp3" autoplay loop></audio>
+
+</body>
+</html>
